@@ -1,4 +1,39 @@
-Translations:
+# Overview
+
+Welcome is basically a python3 backend showing HTML based pages in a GTK+3 webkit application. Javascript is used to modify some actions on the webpage itself e.g. lightbox feature in the themes page hence why you need to compile the scripts as per the README
+
+The python3 backend responds via the webpage javascript when various “actions” are selected from the webpages - clicking on links, buttons etc.
+
+UB welcome is bootstrap v4 based HTML/javascript - so pretty easy to modify - lots of documentation on the web.
+
+e.g. https://getbootstrap.com/docs/4.1/getting-started/introduction/
+
+So all the webpages are in the data subfolder, webpages uses relative links to images in a img subfolder off data
+
+the config subfolder off data drives the various packages, themes etc - so the python welcome backend reads these and remembers the contents.
+
+e.g. https://github.com/UbuntuBudgie/budgie-welcome/blob/master/data/config/packages.json
+
+The initial page shown is index.html
+
+https://github.com/UbuntuBudgie/budgie-welcome/blob/master/data/index.html
+
+The image and distro name is coded here:
+
+https://github.com/UbuntuBudgie/budgie-welcome/blob/master/budgie-welcome#L1157
+
+So from the welcome page you can navigate to the other pages e.g.
+
+https://github.com/UbuntuBudgie/budgie-welcome/blob/master/data/index.html#L34
+
+The python3 backend loads the page into the webkit container - before it does that it looks for the page in the code and if necessary injects jquery stuff to modify the page e.g. https://github.com/UbuntuBudgie/budgie-welcome/blob/master/budgie-welcome#L125
+
+Various debugging options are built into the python app - run ./welcome --help to show them
+
+Hope that helps to navigate the project structure
+
+
+# Translations:
 
 Translations use the same framework used by [Ubuntu MATE Welcome](https://bitbucket.org/ubuntu-mate/ubuntu-mate-welcome) (the parent of this fork).
 
